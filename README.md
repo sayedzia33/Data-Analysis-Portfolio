@@ -194,3 +194,198 @@ Aspiring Data Analyst
 
 
 ## ⭐ If you found this project helpful, consider giving it a Star.
+
+
+# E-commerce_sales-analysis
+Analyzed real e-commerce sales data to uncover revenue trends,  customer behavior, and top-performing products using SQL and Python.  Focused on turning raw data into actionable business insights.
+
+# E-Commerce Sales Analysis Dashboard | Power BI Project
+
+##  Project Overview
+
+This project presents an **interactive E-Commerce Sales Dashboard** built using **Power BI** ,**SQL** and **python**to analyze sales performance, revenue trends, discounts, payment methods, and product categories.
+And the final report is presented with PDF -->
+[PDF Final Report](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/Ecommerce_sales_analysis.pdf)
+The objective of this project is to transform raw sales data into meaningful business insights that help stakeholders understand customer purchasing behavior, identify top-performing products, and make data-driven decisions.
+
+E-commerce sales data used in project is --> [Data](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/ecommerce_sales_analysis.csv)
+
+E-commerce sales jupitor notebook is -->[Jupitor Notebook](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/E-commerece%20sales%20Analytics%20Dashboared%20and%20bussiness%20insights%20project2.ipynb)
+
+E-commerce powerBI Dashboard  is -->[DashBoard](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/Ecommerce_sales_analysis.pbix)
+
+E-commerce Dashboard picture is -->[Dashboard Picture](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/Ecommerce_sales_analysis.png)
+
+E-commerce Final report with SQL PDF file --> [Fnal Report](https://github.com/sayedzia33/E-commerce_sales-analysis/blob/main/Ecommerce_sales_analysis.pdf)
+
+
+
+---
+
+# Business Problem
+
+Businesses generate thousands of sales transactions every day. Without proper analysis, it becomes difficult to answer questions such as:
+
+* Which product categories generate the highest revenue?
+* Which payment methods are most frequently used?
+* How do monthly sales compare throughout the year?
+* How much discount is being offered?
+* Which categories contribute most to total sales?
+
+This dashboard answers these questions through interactive visualizations.
+
+---
+
+#  Dataset Information
+
+The dataset contains e-commerce sales records including:
+
+* Order Details
+* Product Categories
+* Final Price
+* Discount
+* Payment Method
+* Order Month
+* Revenue
+* Product Category
+
+---
+
+#  Tools & Technologies
+
+* **Power BI**
+* **Power Query**
+* **DAX**
+* **Data Cleaning**
+* **Data Visualization**
+* **Business Intelligence**
+
+---
+
+# Dashboard Features
+
+### Executive KPIs
+
+*  Total Revenue
+*  Total Discount
+* Total Sales Value
+*  Revenue by Year
+* Revenue by Month
+
+### Interactive Filters
+
+* Payment Method
+* Month Selection
+
+### Visualizations
+
+* Revenue by Product Category
+* Discount Distribution
+* Monthly Sales Comparison
+* Top Revenue Generating Categories
+* Business Insight Summary
+
+---
+
+#  Key Insights
+
+### Revenue Analysis
+
+* Total Revenue reached approximately **$156K**.
+* Total Sales Value exceeded **$191K**.
+* Clothing generated the highest revenue among all categories.
+
+### Category Performance
+
+Top performing categories include:
+
+* Clothing
+* Books
+* Home & Kitchen
+* Electronics
+* Sports
+
+### Discount Analysis
+
+* Around **$14K** in discounts were provided.
+* Discount distribution is fairly balanced across product categories.
+
+### Monthly Trends
+
+* Sales fluctuate throughout the year.
+* April recorded the highest contribution for Clothing sales.
+
+---
+
+# Dashboard Preview
+
+The dashboard includes:
+
+* KPI Cards
+* Pie Chart
+* Clustered Column Chart
+* Revenue Analysis
+* Interactive Slicers
+* Business Insight Panel
+
+---
+
+#  Skills Demonstrated
+
+* Data Cleaning
+* Data Transformation
+* Data Modeling
+* Dashboard Design
+* Business Intelligence Reporting
+* KPI Development
+* DAX Calculations
+* Data Storytelling
+* Interactive Reporting
+  
+#  Learning Outcomes
+
+Through this project, I learned:
+
+* Building professional Power BI dashboards
+* Creating interactive reports using slicers
+* Writing DAX measures
+* Designing business-friendly visualizations
+* Converting raw data into actionable insights
+* Presenting analytical findings through storytelling
+
+---
+
+#  Future Improvements
+
+* Add Profit Analysis
+* Customer Segmentation
+* Regional Sales Analysis
+* Time-Series Forecasting
+* Customer Lifetime Value (CLV)
+* Inventory Analysis
+* Sales Forecast Dashboard
+
+---
+
+# Author
+
+**Sayed zia**
+
+Aspiring **Data Analyst** passionate about transforming raw data into meaningful insights using:
+
+* SQL
+* Python
+* Power BI
+* GitHub
+
+---
+
+#  If you found this project useful
+
+If you like this project, please consider **starring  the repository** and feel free to share your feedback.
+
+---
+
+
+
+
